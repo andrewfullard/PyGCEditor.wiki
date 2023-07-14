@@ -53,14 +53,11 @@ So, what's currently set up as:
 `<DataPath>G:\Program Files (x86)\Steam\steamapps\common\Star Wars Empire at War\corruption\Mods\TRDev\Data</DataPath>`
 
 Would become:
-`<DataPath>
-
-G:\Program Files (x86)\Steam\steamapps\common\Star Wars Empire at War\corruption\Mods\EmpireatWarExpanded\TR\Data
-
+`<DataPath>G:\Program Files (x86)\Steam\steamapps\common\Star Wars Empire at War\corruption\Mods\EmpireatWarExpanded\TR\Data
 G:\Program Files (x86)\Steam\steamapps\common\Star Wars Empire at War\corruption\Mods\EmpireatWarExpanded\CoreSaga
-
 G:\Program Files (x86)\Steam\steamapps\common\Star Wars Empire at War\corruption\Mods\EmpireatWarExpanded\Data
-
 </DataPath>`
 
 (We keep the submods inside the same folder as the data folder from the core version of it)
+
+Then when saving it back in, it should know which file it's editing came from which original data folder (so edited/new conquests end up in the mod-specific folder, while edited traderoutes end up in the EaWX folder)
