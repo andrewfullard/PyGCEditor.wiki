@@ -34,7 +34,7 @@ Editor-relevant content:
 
 ### CoreSaga
 
-Thrawn's Revenge and Fall of the Republic share certain content because of the time they're set in, which aren't shared by Revan's Revenge. In order to avoid having to keep a copy of the assets in each mod's folder, while also avoiding having Revan's Revenge get extraneous assets (which would happen if they were instead kept in Data, the CoreSage folder exists, containing those shared assets, loaded between EaWX and FotR/TR. As Revan's Revenge is on its own and doesn't share any major bits of content with one mod that isn't shared by all mods (which can then go in the core EaWX folder), it simply goes from EaWX to Revan's Revenge.
+Thrawn's Revenge and Fall of the Republic share certain content because of the time they're set in, which they don't share with Revan's Revenge. In order to avoid having to keep a copy of the assets in each mod's folder, while also avoiding having Revan's Revenge get extraneous assets (which would happen if they were instead kept in Data, the CoreSage folder exists, containing those shared assets, loaded between EaWX and FotR/TR. As Revan's Revenge is on its own and doesn't share any major bits of content with one mod that isn't shared by all mods (which can then go in the core EaWX folder), it simply goes from EaWX to Revan's Revenge.
 
 Editor-relevant content:
 * Units / Structures
