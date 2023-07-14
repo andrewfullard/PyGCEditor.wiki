@@ -22,6 +22,7 @@ This submod is the basis upon which all core functions of the mod are built. Any
 Editor-relevant content:
 * Planets
 * Trade Routes
+* Trade route file list (XML file which tells the game/editor files traderoutes are in)
 
 ### Fall of the Republic / Thrawn's Revenge / Revan's Revenge
 
@@ -31,6 +32,9 @@ Editor-relevant content:
 * Units / Structures
 * Factions
 * Galactic Conquests
+* Conquest manifest (XML file which tells the game which files contain valid galactic conquests)
+* Object manifest (XML file which tells the game/editor which files contain valid game objects)
+* Faction manifest (XML file Tells the game/editor which files contain valid faction objects)
 
 ### CoreSaga
 
@@ -40,3 +44,19 @@ Editor-relevant content:
 * Units / Structures
 
 ***
+
+One goal with the editor is to be able to load and work on the files directly in the development repository, which keeps this submod structure that the editor doesn't currently support. In order to support this, we would need to be able to tell the editor to load the XML/Scripts in a similar way to the game. 
+
+The way the editor loads files is by looking at the manifest files in the loaded mod for game objects (Planets, units, heroes), traderoutes, factions, and conquest maps. We would basically need to set up a prioritized list of data folders which are valid for finding the objects (and manifest lists), then the editor looks for the XML files listed in those manifests from bottom priority to top, overwriting lower-level ones with higher level.
+
+So, what's currently set up as:
+`<DataPath>G:\Program Files (x86)\Steam\steamapps\common\Star Wars Empire at War\corruption\Mods\TRDev\Data</DataPath>`
+
+Would become:
+`<DataPath>
+G:\Program Files (x86)\Steam\steamapps\common\Star Wars Empire at War\corruption\Mods\EmpireatWarExpanded\TR\Data #Thrawn's Revenge
+G:\Program Files (x86)\Steam\steamapps\common\Star Wars Empire at War\corruption\Mods\EmpireatWarExpanded\CoreSaga #CoreSaga
+G:\Program Files (x86)\Steam\steamapps\common\Star Wars Empire at War\corruption\Mods\EmpireatWarExpanded\Data #EaWX Core Data
+</DataPath>`
+
+(We keep the submods inside the same folder as the data folder from the core version of it)
