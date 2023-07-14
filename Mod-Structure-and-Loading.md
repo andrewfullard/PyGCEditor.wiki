@@ -54,9 +54,13 @@ So, what's currently set up as:
 
 Would become:
 `<DataPath>
-G:\Program Files (x86)\Steam\steamapps\common\Star Wars Empire at War\corruption\Mods\EmpireatWarExpanded\TR\Data #Thrawn's Revenge
-G:\Program Files (x86)\Steam\steamapps\common\Star Wars Empire at War\corruption\Mods\EmpireatWarExpanded\CoreSaga #CoreSaga
-G:\Program Files (x86)\Steam\steamapps\common\Star Wars Empire at War\corruption\Mods\EmpireatWarExpanded\Data #EaWX Core Data
+
+G:\Program Files (x86)\Steam\steamapps\common\Star Wars Empire at War\corruption\Mods\EmpireatWarExpanded\TR\Data
+
+G:\Program Files (x86)\Steam\steamapps\common\Star Wars Empire at War\corruption\Mods\EmpireatWarExpanded\CoreSaga
+
+G:\Program Files (x86)\Steam\steamapps\common\Star Wars Empire at War\corruption\Mods\EmpireatWarExpanded\Data
+
 </DataPath>`
 
 (We keep the submods inside the same folder as the data folder from the core version of it)
